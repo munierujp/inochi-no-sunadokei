@@ -4,6 +4,7 @@
   "private": true,
   "description": "命の砂時計",
   "scripts": {
+    "lint:secrets": "bash -o pipefail -c 'git ls-files -z --cached --deduplicate | xargs -0 secretlint --no-glob --no-gitignore --'",
     "dev": "node scripts/generate-pwa.mjs && python3 scripts/dev-server.py",
     "check": "node --check dist/app.mjs && node --check dist/time.mjs && node --check dist/share.mjs && node --check dist/image-card.mjs && node --check dist/pwa.mjs && node --check dist/sw.js",
     "assets": "node scripts/generate-brand-assets.mjs",
@@ -12,6 +13,7 @@
     "test": "node --test tests/*.test.mjs"
   },
   "devDependencies": {
+    "secretlint": "14.1.0",
     "sharp": "^0.35.5"
   }
 }
