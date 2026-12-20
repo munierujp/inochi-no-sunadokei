@@ -16,6 +16,6 @@
   "devDependencies": {
     "lockfile-lint": "5.1.1",
     "secretlint": "14.1.0",
-    "sharp": "^0.35.5"
+    "sharp": "0.35.5"
   }
 }
