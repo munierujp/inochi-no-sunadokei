@@ -25,7 +25,7 @@ npm run dev
 
 [公開リポジトリ](https://github.com/munierujp/inochi-no-sunadokei) の `main` へのpushで、`.github/workflows/pages.yml` がビルド・検証後に `dist/` をGitHub Pagesへ配信します。Actions画面から手動実行もできます。
 
-標準の `ubuntu-latest` ランナーとNode.js 22を使い、有料の大型ランナーは使用しません。Actionsの依存はコミットSHAで固定し、ビルドキャッシュは使用せず、公開用アーティファクトの保存期間は1日です。
+標準の `ubuntu-latest` ランナーとNode.js 24を使い、有料の大型ランナーは使用しません。Actionsの依存はコミットSHAで固定し、ビルドキャッシュは使用せず、公開用アーティファクトの保存期間は1日です。
 
 DNSは `inochi-no-sunadokei.munieru.app` のCNAMEを `munierujp.github.io` に向けます。GitHub側のPages設定にも同じ独自ドメインを登録します。HTTPS証明書の準備完了後にHTTPS強制を有効にします。
 
